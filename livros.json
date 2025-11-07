@@ -1,0 +1,46 @@
+{
+  "ficcao": [
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "ano_publicacao": 1949,
+      "descricao": "Um romance distópico sobre uma sociedade totalitária.",
+      "palavras_chave": ["distopia", "totalitarismo", "liberdade"],
+      "outros_autores": [],
+      "img": "imagens/1984.jpg"
+    }
+  ],
+  "nao_ficcao": [
+    {
+      "titulo": "Sapiens: Uma Breve História da Humanidade",
+      "autor": "Yuval Noah Harari",
+      "ano_publicacao": 2011,
+      "descricao": "Uma análise histórica e científica sobre a evolução da humanidade.",
+      "palavras_chave": ["história", "evolução", "humanidade"],
+      "outros_autores": [],
+      "img": "imagens/sapiens.jpg"
+    }
+  ],
+  "infantil": [
+    {
+      "titulo": "O Pequeno Príncipe",
+      "autor": "Antoine de Saint-Exupéry",
+      "ano_publicacao": 1943,
+      "descricao": "Uma fábula poética sobre amor, amizade e o sentido da vida.",
+      "palavras_chave": ["amizade", "imaginação", "reflexão"],
+      "outros_autores": [],
+      "img": "imagens/principe.jpg"
+    }
+  ],
+  "romance": [
+    {
+      "titulo": "Orgulho e Preconceito",
+      "autor": "Jane Austen",
+      "ano_publicacao": 1813,
+      "descricao": "Um romance clássico que explora temas de amor, classe social e moralidade.",
+      "palavras_chave": ["amor", "sociedade", "moralidade"],
+      "outros_autores": [],
+      "img": "imagens/orgulho.jpg"
+    }
+  ]
+}
